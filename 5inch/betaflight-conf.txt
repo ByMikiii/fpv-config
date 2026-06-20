@@ -29,12 +29,13 @@ serial 5 64 115200 57600 0 115200
 
 # aux
 aux 0 0 0 1800 2100 0 0
-aux 1 1 2 1775 2100 0 0
-aux 2 2 2 1300 1700 0 0
-aux 3 27 3 1700 2100 0 0
-aux 4 13 4 1700 2100 0 0
+aux 1 1 3 1700 2100 0 0
+aux 2 2 3 1300 1700 0 0
+aux 3 46 1 1775 2100 0 0
+aux 4 13 5 1700 2100 0 0
 aux 5 19 1 1300 1700 0 0
-aux 6 35 1 1700 2100 0 0
+aux 6 35 2 1700 2100 0 0
+aux 7 36 4 1700 2100 0 0
 
 # master
 set acc_calibration = -14,60,-26,1
@@ -106,6 +107,6 @@ rateprofile 2
 rateprofile 3
 
 # restore original rateprofile selection
-rateprofile 0
+rateprofile 2
 
 # save configuration
